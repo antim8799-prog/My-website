@@ -1,0 +1,1039 @@
+{
+    "categories": [
+        {
+            "id": "recently-viewed",
+            "name": "Recently Viewed",
+            "description": "Products you've viewed recently",
+            "image": "https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?w=600&h=400&fit=crop&crop=center&q=85",
+            "isRecentlyViewed": true
+        },
+        {
+            "id": "clothing",
+            "name": "Clothing",
+            "description": "Fashion for everyone",
+            "image": "https://images.unsplash.com/photo-1445205170230-053b83016050?w=600&h=400&fit=crop&crop=center&q=85"
+        },
+        {
+            "id": "electronics",
+            "name": "Electronics",
+            "description": "Latest gadgets and devices",
+            "image": "https://images.unsplash.com/photo-1498049794561-7780e7231661?w=600&h=400&fit=crop&crop=center&q=85"
+        },
+        {
+            "id": "home-appliances",
+            "name": "Home Appliances",
+            "description": "Make your home smart",
+            "image": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600&h=400&fit=crop&crop=center&q=85"
+        },
+        {
+            "id": "books",
+            "name": "Books",
+            "description": "Knowledge at your fingertips",
+            "image": "https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=600&h=400&fit=crop&crop=center&q=85"
+        },
+        {
+            "id": "sports",
+            "name": "Sports & Fitness",
+            "description": "Stay active and healthy",
+            "image": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=600&h=400&fit=crop&crop=center&q=85"
+        },
+        {
+            "id": "eating",
+            "name": "Eating & Snacks",
+            "description": "Tasty treats for every craving",
+            "image": "https://images.unsplash.com/photo-1606312619070-d48b4c652a52?w=600&h=400&fit=crop&crop=center&q=85"
+        },
+        {
+            "id": "girls-fashion",
+            "name": "Girls Fashion",
+            "description": "Jhumkas, earrings and stylish jewellery for every occasion.",
+            "image": "https://tiimg.tistatic.com/fp/1/008/000/traditional-silver-with-white-pearls-drop-dome-shape-jhumka-earrings-404.jpg"
+        }
+    ],
+    "products": [
+        {
+            "id": 1,
+            "name": "Wireless Headphones",
+            "brand": "TechSound",
+            "category": "electronics",
+            "price": 2999,
+            "originalPrice": 3999,
+            "discount": 25,
+            "rating": 4.5,
+            "description": "High-quality wireless headphones with noise cancellation and 30-hour battery life.",
+            "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&h=400&fit=crop&crop=center&q=85",
+            "colors": [
+                "Black",
+                "White",
+                "Blue"
+            ],
+            "sizes": [],
+            "inStock": true
+        },
+        {
+            "id": 2,
+            "name": "Cotton T-Shirt",
+            "brand": "FashionWear",
+            "category": "clothing",
+            "price": 599,
+            "originalPrice": 999,
+            "discount": 40,
+            "rating": 4.2,
+            "description": "Comfortable 100% cotton t-shirt perfect for everyday wear.",
+            "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600&h=400&fit=crop&crop=center&q=85",
+            "colors": [
+                "Red",
+                "Blue",
+                "Green",
+                "Black"
+            ],
+            "sizes": [
+                "S",
+                "M",
+                "L",
+                "XL"
+            ],
+            "inStock": true
+        },
+        {
+            "id": 3,
+            "name": "Smart TV 43 inch",
+            "brand": "ViewTech",
+            "category": "electronics",
+            "price": 25999,
+            "originalPrice": 29999,
+            "discount": 13,
+            "rating": 4.7,
+            "description": "43-inch 4K Ultra HD Smart TV with HDR and built-in streaming apps.",
+            "image": "https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?w=600&h=400&fit=crop&crop=center&q=85",
+            "colors": [
+                "Black"
+            ],
+            "sizes": [],
+            "inStock": true
+        },
+        {
+            "id": 4,
+            "name": "Air Fryer",
+            "brand": "KitchenPro",
+            "category": "home-appliances",
+            "price": 4999,
+            "originalPrice": 6999,
+            "discount": 29,
+            "rating": 4.4,
+            "description": "Healthy cooking made easy with this 5L capacity air fryer.",
+            "image": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600&h=400&fit=crop&crop=center&q=85",
+            "colors": [
+                "Black",
+                "White"
+            ],
+            "sizes": [],
+            "inStock": true
+        },
+        {
+            "id": 5,
+            "name": "JavaScript Programming Book",
+            "brand": "TechBooks",
+            "category": "books",
+            "price": 899,
+            "originalPrice": 1299,
+            "discount": 31,
+            "rating": 4.6,
+            "description": "Complete guide to JavaScript programming for beginners to advanced.",
+            "image": "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=600&h=400&fit=crop&crop=center&q=85",
+            "colors": [],
+            "sizes": [],
+            "inStock": true
+        },
+        {
+            "id": 6,
+            "name": "Yoga Mat",
+            "brand": "FitLife",
+            "category": "sports",
+            "price": 1299,
+            "originalPrice": 1999,
+            "discount": 35,
+            "rating": 4.3,
+            "description": "Premium quality yoga mat with excellent grip and cushioning.",
+            "image": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=600&h=400&fit=crop&crop=center&q=85",
+            "colors": [
+                "Purple",
+                "Green",
+                "Blue"
+            ],
+            "sizes": [],
+            "inStock": true
+        },
+        {
+            "id": 7,
+            "name": "Smartphone",
+            "brand": "TechMobile",
+            "category": "electronics",
+            "price": 15999,
+            "originalPrice": 19999,
+            "discount": 20,
+            "rating": 4.5,
+            "description": "Latest smartphone with 64MP camera and 5000mAh battery.",
+            "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600&h=400&fit=crop&crop=center&q=85",
+            "colors": [
+                "Black",
+                "Blue",
+                "White"
+            ],
+            "sizes": [],
+            "inStock": true
+        },
+        {
+            "id": 8,
+            "name": "Denim Jeans",
+            "brand": "StyleWear",
+            "category": "clothing",
+            "price": 1499,
+            "originalPrice": 2499,
+            "discount": 40,
+            "rating": 4.1,
+            "description": "Classic fit denim jeans made from premium quality fabric.",
+            "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?w=600&h=400&fit=crop&crop=center&q=85",
+            "colors": [
+                "Blue",
+                "Black"
+            ],
+            "sizes": [
+                "28",
+                "30",
+                "32",
+                "34",
+                "36"
+            ],
+            "inStock": true
+        },
+        {
+            "id": 9,
+            "name": "Bluetooth Speaker",
+            "brand": "SoundWave",
+            "category": "electronics",
+            "price": 1899,
+            "originalPrice": 2499,
+            "discount": 24,
+            "rating": 4.4,
+            "description": "Portable Bluetooth speaker with 360-degree sound and waterproof design.",
+            "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=600&h=400&fit=crop&crop=center&q=85",
+            "colors": [
+                "Black",
+                "Red",
+                "Blue"
+            ],
+            "sizes": [],
+            "inStock": true
+        },
+        {
+            "id": 10,
+            "name": "Running Shoes",
+            "brand": "SportMax",
+            "category": "sports",
+            "price": 3999,
+            "originalPrice": 5999,
+            "discount": 33,
+            "rating": 4.6,
+            "description": "Professional running shoes with advanced cushioning and breathable mesh.",
+            "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&h=400&fit=crop&crop=center&q=85",
+            "colors": [
+                "Black",
+                "White",
+                "Red"
+            ],
+            "sizes": [
+                "7",
+                "8",
+                "9",
+                "10",
+                "11"
+            ],
+            "inStock": true
+        },
+        {
+            "id": 11,
+            "name": "Coffee Maker",
+            "brand": "BrewMaster",
+            "category": "home-appliances",
+            "price": 6999,
+            "originalPrice": 8999,
+            "discount": 22,
+            "rating": 4.5,
+            "description": "Automatic coffee maker with programmable settings and thermal carafe.",
+            "image": "https://images.unsplash.com/photo-1545665277-5937489579f2?w=600&h=400&fit=crop&crop=center&q=85",
+            "colors": [
+                "Black",
+                "Silver"
+            ],
+            "sizes": [],
+            "inStock": true
+        },
+        {
+            "id": 12,
+            "name": "Leather Jacket",
+            "brand": "StyleCraft",
+            "category": "clothing",
+            "price": 4999,
+            "originalPrice": 7999,
+            "discount": 37,
+            "rating": 4.3,
+            "description": "Genuine leather jacket with classic biker styling and premium finish.",
+            "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=600&h=400&fit=crop&crop=center&q=85",
+            "colors": [
+                "Black",
+                "Brown"
+            ],
+            "sizes": [
+                "S",
+                "M",
+                "L",
+                "XL"
+            ],
+            "inStock": true
+        },
+        {
+            "id": 13,
+            "name": "Fitness Tracker",
+            "brand": "HealthTech",
+            "category": "electronics",
+            "price": 2499,
+            "originalPrice": 3499,
+            "discount": 29,
+            "rating": 4.2,
+            "description": "Advanced fitness tracker with heart rate monitoring and GPS tracking.",
+            "image": "https://images.unsplash.com/photo-1575311373937-040b8e1fd5b6?w=600&h=400&fit=crop&crop=center&q=85",
+            "colors": [
+                "Black",
+                "Blue",
+                "Pink"
+            ],
+            "sizes": [],
+            "inStock": true
+        },
+        {
+            "id": 14,
+            "name": "Cooking Recipe Book",
+            "brand": "ChefMaster",
+            "category": "books",
+            "price": 1299,
+            "originalPrice": 1899,
+            "discount": 32,
+            "rating": 4.7,
+            "description": "Collection of 500+ delicious recipes from around the world.",
+            "image": "https://images.unsplash.com/photo-1589829085413-56de8ae18c73?w=600&h=400&fit=crop&crop=center&q=85",
+            "colors": [],
+            "sizes": [],
+            "inStock": true
+        },
+        {
+            "id": 15,
+            "name": "Dumbbells Set",
+            "brand": "PowerFit",
+            "category": "sports",
+            "price": 3499,
+            "originalPrice": 4999,
+            "discount": 30,
+            "rating": 4.4,
+            "description": "Adjustable dumbbells set with multiple weight plates for home workouts.",
+            "image": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=600&h=400&fit=crop&crop=center&q=85",
+            "colors": [
+                "Black"
+            ],
+            "sizes": [],
+            "inStock": true
+        },
+        {
+            "id": 16,
+            "name": "Blender",
+            "brand": "BlendPro",
+            "category": "home-appliances",
+            "price": 2999,
+            "originalPrice": 3999,
+            "discount": 25,
+            "rating": 4.3,
+            "description": "High-speed blender perfect for smoothies, soups, and healthy drinks.",
+            "image": "https://images.unsplash.com/photo-1570197788417-0e82375c9371?w=600&h=400&fit=crop&crop=center&q=85",
+            "colors": [
+                "Black",
+                "Red",
+                "White"
+            ],
+            "sizes": [],
+            "inStock": true
+        },
+        {
+            "id": 17,
+            "name": "Casual Sneakers",
+            "brand": "ComfortWalk",
+            "category": "clothing",
+            "price": 1999,
+            "originalPrice": 2999,
+            "discount": 33,
+            "rating": 4.1,
+            "description": "Comfortable casual sneakers perfect for everyday wear.",
+            "image": "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=600&h=400&fit=crop&crop=center&q=85",
+            "colors": [
+                "White",
+                "Black",
+                "Gray"
+            ],
+            "sizes": [
+                "7",
+                "8",
+                "9",
+                "10",
+                "11"
+            ],
+            "inStock": true
+        },
+        {
+            "id": 18,
+            "name": "Laptop",
+            "brand": "TechMax",
+            "category": "electronics",
+            "price": 45999,
+            "originalPrice": 54999,
+            "discount": 16,
+            "rating": 4.6,
+            "description": "High-performance laptop with 16GB RAM and 512GB SSD storage.",
+            "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=600&h=400&fit=crop&crop=center&q=85",
+            "colors": [
+                "Silver",
+                "Space Gray"
+            ],
+            "sizes": [],
+            "inStock": true
+        },
+        {
+            "id": 19,
+            "name": "Self-Help Book",
+            "brand": "WisdomPress",
+            "category": "books",
+            "price": 799,
+            "originalPrice": 1199,
+            "discount": 33,
+            "rating": 4.4,
+            "description": "Transformative self-help book for personal development and success.",
+            "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&h=400&fit=crop&crop=center&q=85",
+            "colors": [],
+            "sizes": [],
+            "inStock": true
+        },
+        {
+            "id": 20,
+            "name": "Reading Book",
+            "brand": "Life",
+            "category": "books",
+            "price": 327.18,
+            "originalPrice": 399,
+            "discount": 18,
+            "rating": 4.4,
+            "description": "गुनाहों का देवता - धर्मवीर भारती के इस उपन्यास का प्रकाशन और इसके प्रति पाठकों का अटूट सम्मोहन हिन्दी साहित्य-जगत् की एक बड़ी उपलब्धि बन गये हैं।",
+            "image": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1517755071i/3282557.jpg",
+            "colors": [],
+            "sizes": [],
+            "inStock": true
+        },
+        {
+            "id": 21,
+            "name": "(Ret Ki Machhali)",
+            "brand": "Life",
+            "category": "books",
+            "price": 123,
+            "originalPrice": 599,
+            "discount": 79,
+            "rating": 4.4,
+            "description": "प्रसिद्ध हिंदी उपन्यास है। इसे हिंदी लेखिका कान्ता भारती (Kanta Bharti) ने लिखा है।यह किताब मानवीय भावनाओं, पारिवारिक रिश्तों और जीवन के संघर्षों पर आधारित है।",
+            "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsg5VblyaT3BgyW9kkFgwAVZTnpQI0rpmoWEfrKPJzuw&s=10",
+            "colors": [],
+            "sizes": [],
+            "inStock": true
+        },
+        {
+            "id": 22,
+            "name": "Dark Horse",
+            "brand": "Life",
+            "category": "books",
+            "price": 127,
+            "originalPrice": 199,
+            "discount": 36,
+            "rating": 4.4,
+            "description": "Dark Horse-The intense, gritty realities of young aspirants in India preparing for Union Public Service Commission (UPSC) and civil services exams",
+            "image": "https://m.media-amazon.com/images/I/61gVOwseifL._AC_UF1000,1000_QL80_.jpg",
+            "colors": [],
+            "sizes": [],
+            "inStock": true
+        },
+        {
+            "id": 23,
+            "name": "Wings of Fire",
+            "brand": "Life",
+            "category": "books",
+            "price": 154,
+            "originalPrice": 199,
+            "discount": 23,
+            "rating": 4.4,
+            "description": "Wings of Fire is the 1999 autobiography of Indian aerospace scientist and former President of India, A. P. J. Abdul Kalam. It was written by Kalam and Arun Tiwari",
+            "image": "https://m.media-amazon.com/images/I/815um3ynX-L.jpg",
+            "colors": [],
+            "sizes": [],
+            "inStock": true
+        },
+        {
+            "id": 24,
+            "name": "Girls Arena",
+            "brand": "TrendingJhumka's",
+            "category": "girls-fashion",
+            "price": 999,
+            "originalPrice": 1599,
+            "discount": 38,
+            "rating": 4.2,
+            "description": "Walk with fashion apply this fashionable Jhumka on yourself .It make comely to you.",
+            "image": "https://tiimg.tistatic.com/fp/1/008/000/traditional-silver-with-white-pearls-drop-dome-shape-jhumka-earrings-404.jpg",
+            "colors": [
+                "Multi-design"
+            ],
+            "sizes": [],
+            "inStock": true
+        },
+        {
+            "id": 25,
+            "name": "New Fashion Earring",
+            "brand": "VaishHub Fashion",
+            "category": "girls-fashion",
+            "price": 799,
+            "originalPrice": 1199,
+            "discount": 33,
+            "rating": 4.3,
+            "description": "Stylish fashion earrings for everyday and festive looks.",
+            "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTy0gKiftz9EztbZAf3b51SDUMnx6s8R0tvjLNeTWgM5EHhYDWYb1uZLK0&s=10",
+            "colors": [
+                "Gold"
+            ],
+            "sizes": [],
+            "inStock": true
+        },
+        {
+            "id": 26,
+            "name": "New Fashion Jhumka",
+            "brand": "VaishHub Fashion",
+            "category": "girls-fashion",
+            "price": 1299,
+            "originalPrice": 1799,
+            "discount": 28,
+            "rating": 4.4,
+            "description": "Traditional silver jhumka with elegant pearl detailing.",
+            "image": "https://tiimg.tistatic.com/fp/1/008/000/traditional-silver-with-white-pearls-drop-dome-shape-jhumka-earrings-404.jpg",
+            "colors": [
+                "Silver"
+            ],
+            "sizes": [],
+            "inStock": true
+        },
+        {
+            "id": 27,
+            "name": "Pearl Drop Jhumka",
+            "brand": "VaishHub Fashion",
+            "category": "girls-fashion",
+            "price": 1099,
+            "originalPrice": 1499,
+            "discount": 27,
+            "rating": 4.5,
+            "description": "Elegant pearl drop jhumka for festive and traditional outfits.",
+            "image": "https://images.unsplash.com/photo-1617038220319-276d3cfab638?w=600&h=400&fit=crop&q=85",
+            "colors": [
+                "Gold"
+            ],
+            "sizes": [],
+            "inStock": true
+        },
+        {
+            "id": 28,
+            "name": "Classic Gold Earrings",
+            "brand": "VaishHub Fashion",
+            "category": "girls-fashion",
+            "price": 899,
+            "originalPrice": 1299,
+            "discount": 31,
+            "rating": 4.2,
+            "description": "Classic lightweight earrings that complement everyday fashion.",
+            "image": "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=600&h=400&fit=crop&q=85",
+            "colors": [
+                "Gold"
+            ],
+            "sizes": [],
+            "inStock": true
+        },
+        {
+            "id": 29,
+            "name": "Modern Hoop Earrings",
+            "brand": "VaishHub Fashion",
+            "category": "girls-fashion",
+            "price": 699,
+            "originalPrice": 999,
+            "discount": 30,
+            "rating": 4.1,
+            "description": "Modern hoop earrings for a simple and stylish look.",
+            "image": "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=600&h=400&fit=crop&q=85",
+            "colors": [
+                "Silver"
+            ],
+            "sizes": [],
+            "inStock": true
+        },
+        {
+            "id": 30,
+            "name": "Resistance Bands",
+            "brand": "FlexFit",
+            "category": "sports",
+            "price": 899,
+            "originalPrice": 1299,
+            "discount": 31,
+            "rating": 4.2,
+            "description": "Complete resistance bands set for full-body workouts at home.",
+            "image": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=600&h=400&fit=crop&crop=center&q=85",
+            "colors": [
+                "Multi-color"
+            ],
+            "sizes": [],
+            "inStock": true
+        },
+        {
+            "id": 31,
+            "name": "Business Laptop",
+            "brand": "TechMax",
+            "category": "electronics",
+            "price": 52999,
+            "originalPrice": 64999,
+            "discount": 18,
+            "rating": 4.5,
+            "description": "Reliable laptop with a 13th-generation processor, 16GB RAM, and 1TB SSD.",
+            "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=600&h=400&fit=crop&crop=center&q=85",
+            "colors": [
+                "Silver",
+                "Black"
+            ],
+            "sizes": [],
+            "inStock": true
+        },
+        {
+            "id": 32,
+            "name": "Gaming Laptop",
+            "brand": "GameCore",
+            "category": "electronics",
+            "price": 74999,
+            "originalPrice": 89999,
+            "discount": 17,
+            "rating": 4.6,
+            "description": "Powerful gaming laptop with dedicated graphics, 16GB RAM, and a high-refresh display.",
+            "image": "https://images.unsplash.com/photo-1603302576837-37561b2e2302?w=600&h=400&fit=crop&crop=center&q=85",
+            "colors": [
+                "Black"
+            ],
+            "sizes": [],
+            "inStock": true
+        },
+        {
+            "id": 33,
+            "name": "Student Laptop",
+            "brand": "StudyTech",
+            "category": "electronics",
+            "price": 32999,
+            "originalPrice": 39999,
+            "discount": 18,
+            "rating": 4.3,
+            "description": "Lightweight everyday laptop for study, video calls, browsing, and office work.",
+            "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&h=400&fit=crop&crop=center&q=85",
+            "colors": [
+                "Gray",
+                "Silver"
+            ],
+            "sizes": [],
+            "inStock": true
+        },
+        {
+            "id": 34,
+            "name": "Convertible 2-in-1 Laptop",
+            "brand": "FlexBook",
+            "category": "electronics",
+            "price": 61999,
+            "originalPrice": 72999,
+            "discount": 15,
+            "rating": 4.4,
+            "description": "Versatile touchscreen laptop that folds into a tablet for work and entertainment.",
+            "image": "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?w=600&h=400&fit=crop&crop=center&q=85",
+            "colors": [
+                "Silver"
+            ],
+            "sizes": [],
+            "inStock": true
+        },
+        {
+            "id": 35,
+            "name": "Milk Chocolate Bar",
+            "brand": "CocoaTreat",
+            "category": "eating",
+            "price": 120,
+            "originalPrice": 150,
+            "discount": 20,
+            "rating": 4.5,
+            "description": "Smooth and creamy milk chocolate bar made with rich cocoa.",
+            "image": "https://assets.winni.in/product/primary/2014/6/28149.jpeg?dpr=1&w=1000",
+            "colors": [],
+            "sizes": [],
+            "inStock": true
+        },
+        {
+            "id": 36,
+            "name": "Chocolate Chip Cookies",
+            "brand": "BakeHouse",
+            "category": "eating",
+            "price": 180,
+            "originalPrice": 220,
+            "discount": 18,
+            "rating": 4.4,
+            "description": "Crunchy golden cookies filled with delicious chocolate chips.",
+            "image": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=600&h=400&fit=crop&crop=center&q=85",
+            "colors": [],
+            "sizes": [],
+            "inStock": true
+        },
+        {
+            "id": 37,
+            "name": "Salted Butter",
+            "brand": "DailyDairy",
+            "category": "eating",
+            "price": 265,
+            "originalPrice": 290,
+            "discount": 9,
+            "rating": 4.3,
+            "description": "Fresh creamy salted butter for cooking, baking, and spreading.",
+            "image": "https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d?w=600&h=400&fit=crop&crop=center&q=85",
+            "colors": [],
+            "sizes": [],
+            "inStock": true
+        },
+        {
+            "id": 38,
+            "name": "Mixed Fruit Jam",
+            "brand": "FarmFresh",
+            "category": "eating",
+            "price": 175,
+            "originalPrice": 210,
+            "discount": 17,
+            "rating": 4.2,
+            "description": "Sweet mixed fruit jam made for toast, sandwiches, and breakfast.",
+            "image": "https://images.unsplash.com/photo-1518569656558-1f25e69d93d7?w=600&h=400&fit=crop&crop=center&q=85",
+            "colors": [],
+            "sizes": [],
+            "inStock": true
+        },
+        {
+            "id": 39,
+            "name": "Roasted Almonds",
+            "brand": "NutriBite",
+            "category": "eating",
+            "price": 320,
+            "originalPrice": 380,
+            "discount": 16,
+            "rating": 4.6,
+            "description": "Crunchy roasted almonds packed fresh for a nutritious snack.",
+            "image": "https://images.unsplash.com/photo-1508061253366-f7da158b6d46?w=600&h=400&fit=crop&crop=center&q=85",
+            "colors": [],
+            "sizes": [],
+            "inStock": true
+        },
+        {
+            "id": 40,
+            "name": "Potato Chips",
+            "brand": "SnackTime",
+            "category": "eating",
+            "price": 90,
+            "originalPrice": 110,
+            "discount": 18,
+            "rating": 4.1,
+            "description": "Crispy lightly salted potato chips for a quick anytime snack.",
+            "image": "https://images.unsplash.com/photo-1566478989037-eec170784d0b?w=600&h=400&fit=crop&crop=center&q=85",
+            "colors": [],
+            "sizes": [],
+            "inStock": true
+        },
+        {
+            "id": 41,
+            "name": "Granola Breakfast Cereal",
+            "brand": "HealthyStart",
+            "category": "eating",
+            "price": 299,
+            "originalPrice": 350,
+            "discount": 15,
+            "rating": 4.3,
+            "description": "Crunchy oat granola with nuts and dried fruit for a filling breakfast.",
+            "image": "https://images.unsplash.com/photo-1517093157656-b9eccef91cb1?w=600&h=400&fit=crop&crop=center&q=85",
+            "colors": [],
+            "sizes": [],
+            "inStock": true
+        },
+        {
+            "id": 42,
+            "name": "Strawberry Wafers",
+            "brand": "SweetBite",
+            "category": "eating",
+            "price": 130,
+            "originalPrice": 160,
+            "discount": 19,
+            "rating": 4.2,
+            "description": "Light crispy wafers with a smooth strawberry cream filling.",
+            "image": "https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=600&h=400&fit=crop&crop=center&q=85",
+            "colors": [],
+            "sizes": [],
+            "inStock": true
+        },
+        {
+            "id": 43,
+            "name": "Floral Summer Dress",
+            "brand": "StyleWear",
+            "category": "clothing",
+            "price": 1599,
+            "originalPrice": 2499,
+            "discount": 36,
+            "rating": 4.4,
+            "description": "Lightweight floral dress with a comfortable fit for sunny days and casual outings.",
+            "image": "https://images.unsplash.com/photo-1496747611176-843222e1e57c?w=600&h=400&fit=crop&crop=center&q=85",
+            "colors": [
+                "Yellow",
+                "Blue",
+                "Pink"
+            ],
+            "sizes": [
+                "S",
+                "M",
+                "L",
+                "XL"
+            ],
+            "inStock": true
+        },
+        {
+            "id": 44,
+            "name": "Oversized Denim Jacket",
+            "brand": "UrbanTrend",
+            "category": "clothing",
+            "price": 2299,
+            "originalPrice": 3499,
+            "discount": 34,
+            "rating": 4.5,
+            "description": "Trendy oversized denim jacket that layers easily with casual outfits.",
+            "image": "https://images.unsplash.com/photo-1543076447-215ad9ba6923?w=600&h=400&fit=crop&crop=center&q=85",
+            "colors": [
+                "Blue",
+                "Black"
+            ],
+            "sizes": [
+                "S",
+                "M",
+                "L",
+                "XL"
+            ],
+            "inStock": true
+        },
+        {
+            "id": 45,
+            "name": "Classic Linen Shirt",
+            "brand": "ModernFit",
+            "category": "clothing",
+            "price": 1299,
+            "originalPrice": 1999,
+            "discount": 35,
+            "rating": 4.3,
+            "description": "Breathable linen shirt with a clean look for workdays and weekends.",
+            "image": "https://images.unsplash.com/photo-1603252110481-7ba873bf42ab?w=600&h=400&fit=crop&crop=center&q=85",
+            "colors": [
+                "White",
+                "Beige",
+                "Blue"
+            ],
+            "sizes": [
+                "S",
+                "M",
+                "L",
+                "XL"
+            ],
+            "inStock": true
+        },
+        {
+            "id": 46,
+            "name": "High-Waist Wide Leg Pants",
+            "brand": "FashionWear",
+            "category": "clothing",
+            "price": 1799,
+            "originalPrice": 2799,
+            "discount": 36,
+            "rating": 4.2,
+            "description": "Elegant high-waist wide-leg pants with a relaxed, flattering silhouette.",
+            "image": "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=600&h=400&fit=crop&crop=center&q=85",
+            "colors": [
+                "Black",
+                "Cream",
+                "Green"
+            ],
+            "sizes": [
+                "28",
+                "30",
+                "32",
+                "34",
+                "36"
+            ],
+            "inStock": true
+        },
+        {
+            "id": 47,
+            "name": "Printed Casual Kurti",
+            "brand": "EthnicCharm",
+            "category": "clothing",
+            "price": 999,
+            "originalPrice": 1499,
+            "discount": 33,
+            "rating": 4.4,
+            "description": "Colorful printed kurti designed for comfortable everyday ethnic style.",
+            "image": "https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=600&h=400&fit=crop&crop=center&q=85",
+            "colors": [
+                "Red",
+                "Blue",
+                "Green"
+            ],
+            "sizes": [
+                "S",
+                "M",
+                "L",
+                "XL"
+            ],
+            "inStock": true
+        },
+        {
+            "id": 48,
+            "name": "Minimalist Crossbody Bag",
+            "brand": "ChicCarry",
+            "category": "clothing",
+            "price": 1199,
+            "originalPrice": 1899,
+            "discount": 37,
+            "rating": 4.3,
+            "description": "Compact crossbody bag with a clean design for everyday essentials.",
+            "image": "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=600&h=400&fit=crop&crop=center&q=85",
+            "colors": [
+                "Black",
+                "Brown",
+                "Tan"
+            ],
+            "sizes": [],
+            "inStock": true
+        },
+        {
+            "id": 49,
+            "name": "Front Load Washing Machine",
+            "brand": "HomeEase",
+            "category": "home-appliances",
+            "price": 28999,
+            "originalPrice": 34999,
+            "discount": 17,
+            "rating": 4.5,
+            "description": "Energy-efficient washing machine with multiple wash programs and a quick cycle.",
+            "image": "https://images.unsplash.com/photo-1626806787461-102c1bfaaea1?w=600&h=400&fit=crop&crop=center&q=85",
+            "colors": [
+                "White"
+            ],
+            "sizes": [],
+            "inStock": true
+        },
+        {
+            "id": 50,
+            "name": "Double Door Refrigerator",
+            "brand": "CoolHome",
+            "category": "home-appliances",
+            "price": 42999,
+            "originalPrice": 51999,
+            "discount": 17,
+            "rating": 4.6,
+            "description": "Spacious double-door refrigerator with fast cooling and adjustable shelves.",
+            "image": "https://images.unsplash.com/photo-1571175443880-49e1d25b2bc5?w=600&h=400&fit=crop&crop=center&q=85",
+            "colors": [
+                "Silver",
+                "Black"
+            ],
+            "sizes": [],
+            "inStock": true
+        },
+        {
+            "id": 51,
+            "name": "Robot Vacuum Cleaner",
+            "brand": "CleanBot",
+            "category": "home-appliances",
+            "price": 19999,
+            "originalPrice": 26999,
+            "discount": 26,
+            "rating": 4.3,
+            "description": "Smart robotic vacuum with automatic mapping and powerful everyday cleaning.",
+            "image": "https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=600&h=400&fit=crop&crop=center&q=85",
+            "colors": [
+                "White",
+                "Black"
+            ],
+            "sizes": [],
+            "inStock": true
+        },
+        {
+            "id": 52,
+            "name": "Tower Air Cooler",
+            "brand": "BreezePro",
+            "category": "home-appliances",
+            "price": 8999,
+            "originalPrice": 11999,
+            "discount": 25,
+            "rating": 4.2,
+            "description": "Compact tower air cooler with a large water tank and three cooling speeds.",
+            "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTa4L7UJJ9S_7z00r7vZ6_SDDKXzC2TBGNBb1yQREBUpQ&s=10",
+            "colors": [
+                "White",
+                "Gray"
+            ],
+            "sizes": [],
+            "inStock": true
+        },
+        {
+            "id": 53,
+            "name": "Microwave Oven",
+            "brand": "KitchenPro",
+            "category": "home-appliances",
+            "price": 10999,
+            "originalPrice": 13999,
+            "discount": 21,
+            "rating": 4.4,
+            "description": "Multi-purpose microwave oven for reheating, grilling, and quick home cooking.",
+            "image": "https://images.unsplash.com/photo-1585659722983-3a675dabf23d?w=600&h=400&fit=crop&crop=center&q=85",
+            "colors": [
+                "Black",
+                "Silver"
+            ],
+            "sizes": [],
+            "inStock": true
+        },
+        {
+            "id": 54,
+            "name": "Electric Kettle",
+            "brand": "QuickBoil",
+            "category": "home-appliances",
+            "price": 1499,
+            "originalPrice": 1999,
+            "discount": 25,
+            "rating": 4.5,
+            "description": "Fast-boiling electric kettle with automatic shutoff and a cordless base.",
+            "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfj0cMmQXWQRJNxayQIhfOXGRs_HJv6WSHml9ge5AfSA&s=10",
+            "colors": [
+                "Black",
+                "White"
+            ],
+            "sizes": [],
+            "inStock": true
+        }
+    ]
+}

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form>
+        <center>
+           
+    <div class="login" id="UserLogin">
+        <div>
+        <h1>Snap Chat</h1>
+        <br>
+        <card>
+        <!-- <img  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwqSqBnRd_aH1ab9Qb5xz_QXIzM4zoUIYTi_VWVH47tA&s"> -->
+        </card>
+        <br>
+        </div>
+    <h2 class="u2">Login Page</h2>
+
+        <input type="text" placeholder="Enter your name" >
+        <br><br>
+        <input type="password" placeholder="Enter your password">
+        <br><br>
+        <button id="playBtn" type="submit" onclick="show('home')">Submit</button>
+    <!-- <button type="submit">Submit</button> -->
+    
+   
+ 
+
+    </div>
+    
+    </form>
+   
+    <audio id="myAudio" src="./faaah.mp3" > </audio>
+    
+           
+           
+
+    <script>
+        const playBtn = document.getElementById("playBtn");
+        const audioElement = document.getElementById("myAudio");
+        playBtn.addEventListener("click", () => {
+            audioElement.play()
+            .then(() => {
+                 console.log("Audio has started playing faahn!!!!");
+                 alert("Work in progress ;")
+            })
+            .catch((error) => {
+                console.log("Audio could not play", error);
+            });
+
+           
+
+        });
+    </script>
+    </center>
+</body>
+</html>
